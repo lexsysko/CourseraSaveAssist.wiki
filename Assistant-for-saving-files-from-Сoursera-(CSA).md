@@ -1,5 +1,3 @@
-Welcome to the CourseraSaveAssist wiki!
-
 # Assistant for saving files from Сoursera
 
 Google Chrome Extension "Assistant for saving files from Сoursera" (CSA)
