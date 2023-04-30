@@ -32,3 +32,4 @@ donate: https://patreon.com/lexxai
 ![CSA-OPTION-1-4-UA-1280x800](https://user-images.githubusercontent.com/3278842/235306163-e7d1ddae-4c39-4364-ab2b-74825e4e9f97.png)
 ![Screenshot 2023-04-29 211020](https://user-images.githubusercontent.com/3278842/235319274-38fbe424-7275-45a0-b91b-eb62ee24d811.png)
 
+[English version](https://github.com/lexxai/CourseraSaveAssist/wiki)
