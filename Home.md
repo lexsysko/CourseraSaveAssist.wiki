@@ -21,4 +21,4 @@ Example:
 ![CSA-MENU-EN-1280x800](https://user-images.githubusercontent.com/3278842/235016537-25628c4c-112c-4ad6-b56c-0492131ca91d.png)
 ![Screenshot 2023-04-29 044432](https://user-images.githubusercontent.com/3278842/235278835-ae2b81a6-eb53-448b-bfdf-d48e90980be1.png)
 
-[Ukrainian version](https://github.com/lexxai/CourseraSaveAssist/wiki/%D0%A9%D0%BE-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%3F)
+[Ukrainian version](https://github.com/lexxai/CourseraSaveAssist/wiki/%D0%9F%D0%BE%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%BA-CSA)
