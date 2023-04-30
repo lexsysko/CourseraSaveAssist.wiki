@@ -9,7 +9,7 @@ I did this too, and I realized how inconvenient it is to change the default file
 
 donate: https://patreon.com/lexxai  
 
-[What's new?](https://github.com/lexxai/CourseraSaveAssist/wiki/What's-new)
+### [What's new?](https://github.com/lexxai/CourseraSaveAssist/wiki/What's-new)
 
 ## The application is publicly available in the Chrome Google Web Store
 
