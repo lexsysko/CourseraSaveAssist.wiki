@@ -1,4 +1,4 @@
-# Download  of "**Assistant for saving files from Coursera (CSA)**" from:
+# Assistant for saving files from Coursera (CSA):
 * ### [Google Chrome Web Store](https://chrome.google.com/webstore/detail/assistant-for-saving-file/dmoebncbmkgfpjhjikkjljmbaacncohl)
 * ### [github ](https://github.com/lexxai/CourseraSaveAssist/releases/latest) 
 
