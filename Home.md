@@ -4,7 +4,7 @@ Do you know that access to video materials ends after the course is over, and if
 I did this too, and I realized how inconvenient it is to change the default file name to logical names, and sooner or later you will make a mistake. That's why I came up with the idea to create an application that would help make this easier in a legal way.
 
 ## Google Chrome Extension 
-### "Assistant for saving files from Сoursera" (CSA) ![current version](https://img.shields.io/github/manifest-json/v/lexxai/CourseraSaveAssist)
+### "Assistant for saving files from Сoursera" (CSA) ![GitHub release (latest by date)](https://img.shields.io/github/v/release/lexxai/CourseraSaveAssist) (![current version](https://img.shields.io/github/manifest-json/v/lexxai/CourseraSaveAssist))
 **[Download](https://github.com/lexxai/CourseraSaveAssist/wiki/Download) | [Features](https://github.com/lexxai/CourseraSaveAssist/wiki/Features) | [What's new?](https://github.com/lexxai/CourseraSaveAssist/wiki/What's-new) | [Donate](https://github.com/lexxai/CourseraSaveAssist/wiki/Donate)**
 
 ### The application is publicly available in the [Chrome Google Web Store](https://chrome.google.com/webstore/detail/line/dmoebncbmkgfpjhjikkjljmbaacncohl)
