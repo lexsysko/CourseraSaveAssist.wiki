@@ -1,4 +1,8 @@
-# Помічник для збереження файлів з Сoursera (CSA) ![GitHub release (latest by date)](https://img.shields.io/github/v/release/lexxai/CourseraSaveAssist) (![current version](https://img.shields.io/github/manifest-json/v/lexxai/CourseraSaveAssist))
+# Помічник для збереження файлів з Сoursera (CSA) 
+Останній реліз: ![GitHub release (latest by date)](https://img.shields.io/github/v/release/lexxai/CourseraSaveAssist) 
+
+Версія в розробці: ![current version](https://img.shields.io/github/manifest-json/v/lexxai/CourseraSaveAssist)
+
 **[Завантаження](https://github.com/lexxai/CourseraSaveAssist/wiki/Download) | [Можливості](https://github.com/lexxai/CourseraSaveAssist/wiki/Features) | [Що нового?](https://github.com/lexxai/CourseraSaveAssist/wiki/%D0%A9%D0%BE-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%3F) | [Donate](https://github.com/lexxai/CourseraSaveAssist/wiki/Donate)**
 
 Чи знаєте що доступ до відео матеріалів у Вас закінчується після закінчення курсу, а якщо хочеш відновити у пам'яті згодом знання, то користувачі записують собі відеоматеріали до власних носіїв якщо є така можливість.
