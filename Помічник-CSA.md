@@ -1,25 +1,23 @@
-# Помічник для збереження файлів з Сoursera (CSA)
+# Помічник для збереження файлів з Сoursera (CSA) ![GitHub release (latest by date)](https://img.shields.io/github/v/release/lexxai/CourseraSaveAssist) (![current version](https://img.shields.io/github/manifest-json/v/lexxai/CourseraSaveAssist))
+**[Завантаження](https://github.com/lexxai/CourseraSaveAssist/wiki/Download) | [Можливості](https://github.com/lexxai/CourseraSaveAssist/wiki/Features) | [Що нового?](https://github.com/lexxai/CourseraSaveAssist/wiki/%D0%A9%D0%BE-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%3F) | [Donate](https://github.com/lexxai/CourseraSaveAssist/wiki/Donate)**
 
 Чи знаєте що доступ до відео матеріалів у Вас закінчується після закінчення курсу, а якщо хочеш відновити у пам'яті згодом знання, то користувачі записують собі відеоматеріали до власних носіїв якщо є така можливість.
 Я теж робив такі дії, і зрозумів як це дуже не зручно змінювати ім'я файлів за замовчуванням до логічних назв, і рано чи пізно зробиш помилку. Тому виникла така ідея створити додаток що допоможе зробити цю справу легше у легальний спосіб.
-
-## [Що нового ?](https://github.com/lexxai/CourseraSaveAssist/wiki/%D0%A9%D0%BE-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%3F)
 
 ## Додаток є в публічному доступі в Chrome Google Web Store
 
 [https://chrome.google.com/webstore/detail/line/dmoebncbmkgfpjhjikkjljmbaacncohl
 ](https://chrome.google.com/webstore/detail/line/dmoebncbmkgfpjhjikkjljmbaacncohl)
 
-Приклдади:
+Приклади:
 - https://lexxai.blogspot.com/2023/04/chrome-edge-oursera.html
 - https://youtu.be/rm9IyYF9Vco
 
 Локалізацію створено за допомогою: [https://crowdin.com/project/courserasaveassist](https://crowdin.com/project/courserasaveassist)
-
 ![CSA-MENU-UA-1280x800](https://user-images.githubusercontent.com/3278842/235016549-f0b272c3-493f-4dbb-85bb-76a769a3dcf6.png)
 ![CSA-OPTION-1-4-UA-1280x800](https://user-images.githubusercontent.com/3278842/235306163-e7d1ddae-4c39-4364-ab2b-74825e4e9f97.png)
 ![Screenshot 2023-04-29 211020](https://user-images.githubusercontent.com/3278842/235319274-38fbe424-7275-45a0-b91b-eb62ee24d811.png)
 
-donate: https://patreon.com/lexxai  
+[Donate](https://github.com/lexxai/CourseraSaveAssist/wiki/Donate)
 
 [English version](https://github.com/lexxai/CourseraSaveAssist/wiki)
