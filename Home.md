@@ -7,7 +7,7 @@ I did this too, and I realized how inconvenient it is to change the default file
 ### "Assistant for saving files from Сoursera" (CSA) ![GitHub release (latest by date)](https://img.shields.io/github/v/release/lexxai/CourseraSaveAssist) (![current version](https://img.shields.io/github/manifest-json/v/lexxai/CourseraSaveAssist))
 **[Download](https://github.com/lexxai/CourseraSaveAssist/wiki/Download) | [Features](https://github.com/lexxai/CourseraSaveAssist/wiki/Features) | [What's new?](https://github.com/lexxai/CourseraSaveAssist/wiki/What's-new) | [Donate](https://github.com/lexxai/CourseraSaveAssist/wiki/Donate)**
 
-### The application is publicly available in the [Chrome Google Web Store](https://chrome.google.com/webstore/detail/line/dmoebncbmkgfpjhjikkjljmbaacncohl)
+### The application is publicly available in the Chrome Google Web Store  [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/dmoebncbmkgfpjhjikkjljmbaacncohl)](https://github.com/lexxai/CourseraSaveAssist/wiki/Download)
 
 Example:
 - https://lexxai.blogspot.com/2023/04/chrome-edge-oursera.html
