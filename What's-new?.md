@@ -1,3 +1,10 @@
+## version 1.6:
+- The mechanism for saving files has been redesigned, now it is done through the browser API.
+- Added a background process to control notifications from processes about saving files.
+- Added a counter of stored files and its decrease after the actual saving of these files.
+- Control of saved files by yourself/others.
+- Added a prefix with the course name to the file name 
+
 ## version 1.5:
 - Displays information about all available additional languages for the current video when you hover over the video title.
 - Added the option to store additional video description and subtitles in other languages. The list is separated by commas.
