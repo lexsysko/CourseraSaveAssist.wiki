@@ -4,6 +4,7 @@
 - Added a counter of stored files and its decrease after the actual saving of these files.
 - Control of saved files by yourself/others.
 - Added a prefix with the course name to the file name 
+- Added automatic change to dark and light theme according to browser themes
 
 ## version 1.5:
 - Displays information about all available additional languages for the current video when you hover over the video title.
