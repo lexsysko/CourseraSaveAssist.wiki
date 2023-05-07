@@ -20,8 +20,9 @@ The application has also been additionally tested in the following browsers:
 Example:
 - https://lexxai.blogspot.com/2023/04/chrome-edge-oursera.html
 - https://youtu.be/rm9IyYF9Vco
+- https://youtube.com/shorts/0R2FYYBiBNw
 
-![CSA-MENU-EN-1280x800](https://user-images.githubusercontent.com/3278842/235016537-25628c4c-112c-4ad6-b56c-0492131ca91d.png)
-![Screenshot 2023-04-29 044432](https://user-images.githubusercontent.com/3278842/235278835-ae2b81a6-eb53-448b-bfdf-d48e90980be1.png)
+![CSA-MENU1-EN-1-6](https://user-images.githubusercontent.com/3278842/236651226-d08b0ac9-33a9-4c0d-9cee-e4f6cd1774dd.png)
+![CSA-OPTION-1-6-EN](https://user-images.githubusercontent.com/3278842/236651238-289f12a7-b864-4966-8373-398c7d983317.png)
 
 [Ukrainian version](https://github.com/lexxai/CourseraSaveAssist/wiki/%D0%9F%D0%BE%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%BA-CSA)
