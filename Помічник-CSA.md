@@ -17,11 +17,12 @@
 Приклади:
 - https://lexxai.blogspot.com/2023/04/chrome-edge-oursera.html
 - https://youtu.be/rm9IyYF9Vco
+- https://youtube.com/shorts/0R2FYYBiBNw
 
 Локалізацію створено за допомогою: [https://crowdin.com/project/courserasaveassist](https://crowdin.com/project/courserasaveassist)
-![CSA-MENU-UA-1280x800](https://user-images.githubusercontent.com/3278842/235016549-f0b272c3-493f-4dbb-85bb-76a769a3dcf6.png)
-![CSA-OPTION-1-4-UA-1280x800](https://user-images.githubusercontent.com/3278842/235306163-e7d1ddae-4c39-4364-ab2b-74825e4e9f97.png)
-![Screenshot 2023-04-29 211020](https://user-images.githubusercontent.com/3278842/235319274-38fbe424-7275-45a0-b91b-eb62ee24d811.png)
+
+![CSA-MENU1-UA-1-6](https://user-images.githubusercontent.com/3278842/236651277-6c3d7f20-1121-4cbe-8b38-478713342ec1.png)
+![CSA-OPTION-1-6-UA](https://user-images.githubusercontent.com/3278842/236651278-8085b166-27d9-4e5f-9c16-99ea2b8561a9.png)
 
 [Donate](https://github.com/lexxai/CourseraSaveAssist/wiki/Donate)
 
