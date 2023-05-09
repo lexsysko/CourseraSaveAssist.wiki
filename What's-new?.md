@@ -1,3 +1,8 @@
+## version 1.7:
+ - For compatibility with some browsers, an alternative file upload method has been added
+ - The mechanism for counting saved files has been redesigned.
+ - Added information about a previously saved file when hovering over the name
+
 ## version 1.6:
 - The mechanism for saving files has been redesigned, now it is done through the browser API.
 - Added a background process to control notifications from processes about saving files.
