@@ -1,5 +1,5 @@
 ## version 1.7:
- - For compatibility with some browsers, an alternative file upload method has been added
+ - For compatibility with some browsers, an alternative file download method has been added
  - The mechanism for counting saved files has been redesigned.
  - Added information about a previously saved file when hovering over the name
 
