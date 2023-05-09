@@ -1,7 +1,7 @@
 ## version 1.7:
- - For compatibility with some browsers, an alternative file download method has been added
- - The mechanism for counting saved files has been redesigned.
- - Added information about a previously saved file when hovering over the name
+- For compatibility with some browsers, an alternative file download method has been added to the settings section.
+- The mechanism for counting saved files has been redesigned.
+- Added information about a previously saved file when hovering over the name.
 
 ## version 1.6:
 - The mechanism for saving files has been redesigned, now it is done through the browser API.
