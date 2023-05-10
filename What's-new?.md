@@ -1,5 +1,5 @@
 ## version 1.7:
-- For compatibility with some browsers, an alternative file download method has been added to the settings section.
+- For compatibility with some browsers, an alternative file download method has been added to the settings section. This can solve the problem of saving on some systems, such as previous versions of macOS.
 - The mechanism for counting saved files has been redesigned.
 - Added information about a previously saved file when hovering over the name.
 - Added an indicator that this is a new object to be saved. Green or red dot as a prefix to the title name.
