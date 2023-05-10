@@ -22,7 +22,8 @@ Example:
 - https://youtu.be/rm9IyYF9Vco
 - https://youtube.com/shorts/0R2FYYBiBNw
 
-![CSA-MENU1-EN-1-6](https://user-images.githubusercontent.com/3278842/236651226-d08b0ac9-33a9-4c0d-9cee-e4f6cd1774dd.png)
-![CSA-OPTION-1-6-EN](https://user-images.githubusercontent.com/3278842/236651238-289f12a7-b864-4966-8373-398c7d983317.png)
+![CSA-MENU1-EN-1-7](https://github.com/lexxai/CourseraSaveAssist/assets/3278842/8fe1d3c3-d32f-4f95-a37d-2b962283bf90)
+![CSA-OPTION-EN-1-7](https://github.com/lexxai/CourseraSaveAssist/assets/3278842/1d1ea4cd-1189-4ec8-aa1b-c70d12d65239)
+
 
 [Ukrainian version](https://github.com/lexxai/CourseraSaveAssist/wiki/%D0%9F%D0%BE%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%BA-CSA)
