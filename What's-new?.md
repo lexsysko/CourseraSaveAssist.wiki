@@ -2,7 +2,7 @@
 - For compatibility with some browsers, an alternative file download method has been added to the settings section.
 - The mechanism for counting saved files has been redesigned.
 - Added information about a previously saved file when hovering over the name.
-- Added an indicator that this is a new object to be saved. Green or red dot as a prefix to the name.
+- Added an indicator that this is a new object to be saved. Green or red dot as a prefix to the title name.
 
 ## version 1.6:
 - The mechanism for saving files has been redesigned, now it is done through the browser API.
