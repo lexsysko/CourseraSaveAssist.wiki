@@ -7,7 +7,7 @@ I did this too, and I realized how inconvenient it is to change the default file
 ### "Assistant for saving files from Сoursera" (CSA) 
 Latest release: ![GitHub release (latest by date)](https://img.shields.io/github/v/release/lexxai/CourseraSaveAssist) 
 
-Version for development: ![current version](https://img.shields.io/github/manifest-json/v/lexxai/CourseraSaveAssist)
+Version for development: [![current version](https://img.shields.io/github/manifest-json/v/lexxai/CourseraSaveAssist)](https://github.com/lexxai/CourseraSaveAssist/archive/refs/heads/main.zip)
 
 **[Download](https://github.com/lexxai/CourseraSaveAssist/wiki/Download) | [Features](https://github.com/lexxai/CourseraSaveAssist/wiki/Features) | [What's new?](https://github.com/lexxai/CourseraSaveAssist/wiki/What's-new%3F) | [Donate](https://github.com/lexxai/CourseraSaveAssist/wiki/Donate)**
 
