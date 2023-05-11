@@ -14,6 +14,7 @@ Version for development: [![current version](https://img.shields.io/github/manif
 ### The application is publicly available in the Chrome Google Web Store  [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/dmoebncbmkgfpjhjikkjljmbaacncohl)](https://github.com/lexxai/CourseraSaveAssist/wiki/Download)
 
 The application has also been additionally tested in the following browsers:
+- Google Chrome (113.0.5672.92 (Official Build) x86-64, macOS Ventura v.13.3.1, 13.0.1)
 - Microsoft Egde (112.0.1722.68, Windows 11 x64)
 - Opera (98.0.4759.15, Windows 11 x64)
 
