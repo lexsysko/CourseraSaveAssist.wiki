@@ -11,6 +11,7 @@
 ### Додаток є в публічному доступі в Chrome Google Web Store [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/dmoebncbmkgfpjhjikkjljmbaacncohl)](https://github.com/lexxai/CourseraSaveAssist/wiki/%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F)
 
 Також додатково перевірено роботу додатка в наступних браузерах:
+- Google Chrome (113.0.5672.92 (Official Build) x86-64, macOS Ventura v.13.3.1, 13.0.1)
 - Microsoft Egde (112.0.1722.68, Windows 11 x64)
 - Opera (98.0.4759.15, Windows 11 x64)
 
