@@ -15,6 +15,9 @@
 - Microsoft Egde (112.0.1722.68, Windows 11 x64)
 - Opera (98.0.4759.15, Windows 11 x64)
 
+Виявлено проблеми у браузерах, для них використовувати опцію сумісності:
+- Google Chrome (112.0.5615.137 macOS Monterey версія 1.6 )
+
 Приклади:
 - https://lexxai.blogspot.com/2023/04/chrome-edge-oursera.html
 - https://youtu.be/rm9IyYF9Vco
