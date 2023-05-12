@@ -1,4 +1,4 @@
-# Помічник для збереження файлів з Сoursera (CSA) 
+# CSA - Помічник для збереження файлів з Сoursera
 Останній реліз: ![GitHub release (latest by date)](https://img.shields.io/github/v/release/lexxai/CourseraSaveAssist) 
 
 Версія в розробці: [![current version](https://img.shields.io/github/manifest-json/v/lexxai/CourseraSaveAssist)](https://github.com/lexxai/CourseraSaveAssist/archive/refs/heads/main.zip)
