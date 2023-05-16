@@ -1,7 +1,14 @@
 # Assistant for saving files from Сoursera
 
-Do you know that access to video materials ends after the course is over, and if you want to recall the knowledge later, users record video materials to their own media if they have such an opportunity.
-I did this too, and I realized how inconvenient it is to change the default file name to logical names, and sooner or later you will make a mistake. That's why I came up with the idea to create an application that would help make this easier in a legal way.
+"CSA - Assistant for saving files from Сoursera" - a browser extension for Google Chrome that makes saving Coursera video materials easy and convenient.
+
+Did you know that once you finish a course, you lose access to its video materials? If you want to retain those valuable insights for future reference, you may have resorted to recording videos onto your own storage devices. However, this process can be inconvenient, especially when it comes to renaming files or making mistakes.
+
+With "CSA - Assistant for saving files from Сoursera", you can effortlessly tackle this challenge in a legal and user-friendly manner. Our extension enables you to save Coursera videos with logical and intuitive file names. Say goodbye to tedious renaming and errors - our assistant takes care of it all!
+
+To get started with the extension, simply visit the [Chrome Web Store](https://chrome.google.com/webstore/detail/assistant-for-saving-file/dmoebncbmkgfpjhjikkjljmbaacncohl) and install it. Saving Coursera video materials has never been easier!
+
+We understand the importance of retaining knowledge, and our mission is to empower you in your learning journey. Join thousands of satisfied users who have embraced "CSA - Assistant for saving files from Сoursera" and enjoy seamless video saving from Coursera. Experience the convenience and peace of mind today!
 
 ## Google Chrome Extension 
 ### "Assistant for saving files from Сoursera" (CSA) 
