@@ -1,3 +1,6 @@
+## Version 1.8:
+- Search for videos in a list. Find the name of the video in the list in the left pane. And scroll through the list to the name of the current video. It is useful when the module has a large number of sections and you need to take the course again, but in a different language.
+
 ## version 1.7:
 - For compatibility with some browsers, an alternative file download method has been added to the settings section. This can solve the problem of saving on some operating systems, such as earlier versions of macOS.
 - The mechanism for counting saved files has been redesigned.
