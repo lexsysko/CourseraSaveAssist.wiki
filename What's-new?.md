@@ -1,4 +1,4 @@
-## Version 1.8:
+## version 1.8:
 - Search for videos in a list. Find the name of the video in the list in the left pane. And scroll through the list to the name of the current video. It is useful when the module has a large number of sections and you need to take the course again, but in a different language.
 
 ## version 1.7:
