@@ -33,6 +33,7 @@ Example:
 - https://youtu.be/rm9IyYF9Vco
 - https://youtube.com/shorts/0R2FYYBiBNw
 - https://youtu.be/zKw2jqzErW0
+- https://youtu.be/ajOcopEuxGI
 
 ![CSA-MENU1-EN-1-7](https://github.com/lexxai/CourseraSaveAssist/assets/3278842/8fe1d3c3-d32f-4f95-a37d-2b962283bf90)
 ![CSA-OPTION-EN-1-7](https://github.com/lexxai/CourseraSaveAssist/assets/3278842/1d1ea4cd-1189-4ec8-aa1b-c70d12d65239)
