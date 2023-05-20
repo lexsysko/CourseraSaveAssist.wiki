@@ -29,6 +29,7 @@
 - https://youtu.be/rm9IyYF9Vco
 - https://youtube.com/shorts/0R2FYYBiBNw
 - https://youtu.be/zKw2jqzErW0
+- https://youtu.be/ajOcopEuxGI
 
 Локалізацію створено за допомогою: [https://crowdin.com/project/courserasaveassist](https://crowdin.com/project/courserasaveassist)
 [![Crowdin](https://badges.crowdin.net/courserasaveassist/localized.svg)](https://crowdin.com/project/courserasaveassist)
