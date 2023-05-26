@@ -30,10 +30,7 @@ There are problems with browsers, use the compatibility option for them:
 
 Example:
 - https://lexxai.blogspot.com/2023/04/chrome-edge-oursera.html
-- https://youtu.be/rm9IyYF9Vco
-- https://youtube.com/shorts/0R2FYYBiBNw
-- https://youtu.be/zKw2jqzErW0
-- https://youtu.be/ajOcopEuxGI
+- https://www.youtube.com/playlist?list=PLAh8fZIeoVeULJoj2ADdioPu9m1pM0etL
 
 ![CSA-MENU1-EN-1-7](https://github.com/lexxai/CourseraSaveAssist/assets/3278842/8fe1d3c3-d32f-4f95-a37d-2b962283bf90)
 ![CSA-OPTION-EN-1-7](https://github.com/lexxai/CourseraSaveAssist/assets/3278842/1d1ea4cd-1189-4ec8-aa1b-c70d12d65239)
