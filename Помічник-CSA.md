@@ -26,10 +26,7 @@
 
 Приклади:
 - https://lexxai.blogspot.com/2023/04/chrome-edge-oursera.html
-- https://youtu.be/rm9IyYF9Vco
-- https://youtube.com/shorts/0R2FYYBiBNw
-- https://youtu.be/zKw2jqzErW0
-- https://youtu.be/ajOcopEuxGI
+- https://www.youtube.com/playlist?list=PLAh8fZIeoVeULJoj2ADdioPu9m1pM0etL
 
 Локалізацію створено за допомогою: [https://crowdin.com/project/courserasaveassist](https://crowdin.com/project/courserasaveassist)
 [![Crowdin](https://badges.crowdin.net/courserasaveassist/localized.svg)](https://crowdin.com/project/courserasaveassist)
