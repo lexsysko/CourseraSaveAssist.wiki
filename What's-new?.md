@@ -1,3 +1,10 @@
+## version 1.9
+- New option to add a video duration in minutes to the file name. The duration is rounded to the nearest whole number.
+- If the video search function is enabled, a color mark is added to the list of videos in the left pane to indicate whether the file has already been downloaded.
+  This mark changes when the page is loaded, analyzing the status of the file (new - green, existing - red).
+  It also changes at the beginning of file download (yellow) and after all files are downloaded (red).
+  The status of whether the file has been downloaded or not is calculated only on the basis of the previously saved video file.
+
 ## version 1.8:
 - Search for videos in a list. Find the name of the video in the list in the left pane. And scroll through the list to the name of the current video. It is useful when the module has a large number of sections and you need to take the course again, but in a different language.  https://youtu.be/ajOcopEuxGI
 
