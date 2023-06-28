@@ -1,5 +1,7 @@
 ## version 2.0.2
 
+https://youtu.be/iCNct3OhuIY
+
 ## version 1.9.0
 - New option to add a video duration in minutes to the file name. The duration is rounded to the nearest whole number.
 - If the video search function is enabled, a color mark is added to the list of videos in the left pane to indicate whether the file has already been downloaded.
