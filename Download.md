@@ -1,3 +1,4 @@
 # Assistant for saving files from Coursera (CSA):
 * ### [Google Chrome Web Store](https://chrome.google.com/webstore/detail/assistant-for-saving-file/dmoebncbmkgfpjhjikkjljmbaacncohl) ![Chrome Web Store](https://img.shields.io/chrome-web-store/v/dmoebncbmkgfpjhjikkjljmbaacncohl)
+* ### [Microsoft Edge Web Store](https://microsoftedge.microsoft.com/addons/detail/fnjgionjnhjhmpcjhnpmggpncienngih) [![Static Badge](https://img.shields.io/badge/microsoft%20web%20store_-v.2.0.2-blue)](https://microsoftedge.microsoft.com/addons/detail/fnjgionjnhjhmpcjhnpmggpncienngih)
 * ### [github ](https://github.com/lexxai/CourseraSaveAssist/releases/latest) ![GitHub release (latest by date)](https://img.shields.io/github/v/release/lexxai/CourseraSaveAssist)
