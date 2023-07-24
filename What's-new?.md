@@ -1,3 +1,13 @@
+## version 2.1.0
+
+The integration of the video subtitle translation module (CST) into the automatic mode has been implemented.
+
+![зображення](https://github.com/lexxai/CourseraSaveAssist/assets/3278842/a5cade03-05d2-44cd-b41b-6a21512760be)
+
+![зображення](https://github.com/lexxai/CourseraSaveAssist/assets/3278842/90774909-d212-47fd-a833-a08e605b3d78)
+
+
+
 ## version 2.0.2
 
 https://youtu.be/iCNct3OhuIY
