@@ -10,6 +10,8 @@ To get started with the extension, simply visit the [Chrome Web Store](https://c
 
 We understand the importance of retaining knowledge, and our mission is to empower you in your learning journey. Join thousands of satisfied users who have embraced "CSA - Assistant for saving files from Сoursera" and enjoy seamless video saving from Coursera. Experience the convenience and peace of mind today!
 
+And from version 2.1.2, the extension has an integrated module from another browser extension "[CST](https://github.com/lexxai/coursera-subtitle-translate-extension)" that will help to translate video subtitles when watching training courses if the automatic mode is enabled.
+
 ## Google Chrome Extension 
 ### "Assistant for saving files from Сoursera" (CSA) 
 Latest release: ![GitHub release (latest by date)](https://img.shields.io/github/v/release/lexxai/CourseraSaveAssist) 
