@@ -11,6 +11,8 @@
 
 "CSA - Помічник для збереження файлів з Coursera" допоможе вам зробити це все швидко, легко та в легальний спосіб. Розширення дозволяє вам зберігати відеоматеріали з Coursera зі зручними та логічними назвами файлів. Ви можете забути про марудні перейменування та помилки - мій помічник зробить все за вас!
 
+А з версії 2.1.2 розширення має інтегрований модуль з іншого плагіна "[CST](https://github.com/lexxai/coursera-subtitle-translate-extension)" котрий допоможе прекладати субтрири відео при перегляді навчальних курсів за умови ввімкення автоматичного режиму.
+
 Щоб почати використовувати розширення, просто перейдіть за посиланням у [Chrome Web Store](https://chrome.google.com/webstore/detail/assistant-for-saving-file/dmoebncbmkgfpjhjikkjljmbaacncohl) та встановіть його. Збереження відеоматеріалів з Coursera ніколи не було таким простим!
 
 ### Додаток є в публічному доступі в Chrome Google Web Store [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/dmoebncbmkgfpjhjikkjljmbaacncohl)](https://github.com/lexxai/CourseraSaveAssist/wiki/%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F)
