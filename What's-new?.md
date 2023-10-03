@@ -1,3 +1,6 @@
+## version 2.1.3
+Adapted to Coursera site changes (2023.10)
+
 ## version 2.1.0
 
 The integration of the video subtitle translation module (CST) into the automatic mode has been implemented.
@@ -45,7 +48,7 @@ https://youtu.be/iCNct3OhuIY
 - Information about the generated file name is displayed when you hover over the save button. 
 
 ## version 1.4:
-- Using coursera API to get media information
+- Using Coursera API to get media information
 - Added automatic file numbering within a single module
 - Added a choice of video image quality
 - Added a choice to store additional video transcript in another language
