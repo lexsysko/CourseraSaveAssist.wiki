@@ -1,3 +1,15 @@
+## version 2.2.0
+
+Adapted to changes to the Coursera website (2024.01)
+
+Fixed the automatic translation of subtitles.
+
+Language code has been added to the file name of subtitles and texts.
+
+The language is determined only by the language of the entire portal, not by the selected language in the video menu.
+
+To change the language of subtitles that are different from the portal language, turn off the subtitle storage in the settings, and select the option to store additional subtitles and define your own list of additional languages.
+
 ## version 2.1.3
 Adapted to Coursera site changes (2023.10)
 
