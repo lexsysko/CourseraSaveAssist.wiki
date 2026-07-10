@@ -34,9 +34,9 @@ Example:
 - https://lexxai.blogspot.com/2023/04/chrome-edge-oursera.html
 - https://www.youtube.com/playlist?list=PLAh8fZIeoVeULJoj2ADdioPu9m1pM0etL
 
-<img width="1743" height="858" alt="CSA-2026-07-1" src="https://github.com/user-attachments/assets/2a061428-0c6b-4cfa-843d-54d3f18ec581" />
-<img width="1796" height="801" alt="CSA-2026-07-2" src="https://github.com/user-attachments/assets/e8f4ed1f-7924-4511-8c6e-dceb7d00c481" />
-<img width="1377" height="787" alt="CSA-2026-07-3" src="https://github.com/user-attachments/assets/057310ba-058a-4547-a292-33fe51c55e3f" />
+![i1](https://github.com/user-attachments/assets/2a061428-0c6b-4cfa-843d-54d3f18ec581)
+![i2](https://github.com/user-attachments/assets/e8f4ed1f-7924-4511-8c6e-dceb7d00c481)
+![i3](https://github.com/user-attachments/assets/057310ba-058a-4547-a292-33fe51c55e3f)
 
 
 [Ukrainian version](https://github.com/lexxai/CourseraSaveAssist/wiki/%D0%9F%D0%BE%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%BA-CSA)
