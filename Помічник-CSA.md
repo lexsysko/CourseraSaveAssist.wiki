@@ -33,8 +33,9 @@
 Локалізацію створено за допомогою: [https://crowdin.com/project/courserasaveassist](https://crowdin.com/project/courserasaveassist)
 [![Crowdin](https://badges.crowdin.net/courserasaveassist/localized.svg)](https://crowdin.com/project/courserasaveassist)
 
-![CSA-MENU1-UA-1-7](https://github.com/lexxai/CourseraSaveAssist/assets/3278842/e1c236ed-165e-4b0b-a2f6-0e3c267f2cc7)
-![CSA-OPTION-UA-1-7](https://github.com/lexxai/CourseraSaveAssist/assets/3278842/22c1e885-e137-4df3-9d7d-90697e0c344c)
+![i1](https://github.com/user-attachments/assets/2a061428-0c6b-4cfa-843d-54d3f18ec581)
+![i2](https://github.com/user-attachments/assets/e8f4ed1f-7924-4511-8c6e-dceb7d00c481)
+![i3](https://github.com/user-attachments/assets/057310ba-058a-4547-a292-33fe51c55e3f)
 
 [Donate](https://github.com/lexxai/CourseraSaveAssist/wiki/Donate)
 
