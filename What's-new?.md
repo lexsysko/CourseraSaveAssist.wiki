@@ -1,3 +1,7 @@
+## version 3.0.0
+
+Adapted to changes to the Coursera website (2026.07)
+
 ## version 2.2.0
 
 Adapted to changes to the Coursera website (2024.01)
